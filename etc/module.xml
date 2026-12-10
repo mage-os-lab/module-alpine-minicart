@@ -4,6 +4,7 @@
     <module name="MageOS_AlpineMinicart">
         <sequence>
             <module name="MageOS_AlpineLoader"/>
+            <module name="Magento_Store"/>
             <module name="MageOS_AlpineLocalStorage"/>
             <module name="MageOS_AlpineMessage"/>
         </sequence>

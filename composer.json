@@ -5,6 +5,7 @@
     "type": "magento2-module",
     "require": {
         "magento/framework": "^103.0",
+        "magento/module-store": "^101.0",
         "mage-os/module-alpine-loader": "*",
         "mage-os/module-alpine-local-storage": "*",
         "mage-os/module-alpine-messages": "*",

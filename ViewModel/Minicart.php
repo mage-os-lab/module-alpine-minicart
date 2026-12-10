@@ -5,6 +5,7 @@ namespace MageOS\AlpineMinicart\ViewModel;
 
 use Magento\Framework\App\Config\ScopeConfigInterface;
 use Magento\Framework\View\Element\Block\ArgumentInterface;
+use Magento\Store\Model\ScopeInterface;
 
 class Minicart implements ArgumentInterface
 {
@@ -15,11 +16,14 @@ class Minicart implements ArgumentInterface
 
     public function count()
     {
-        return (int)$this->scopeConfig->getValue('checkout/sidebar/count');
+        return (int)$this->scopeConfig->getValue('checkout/sidebar/count', ScopeInterface::SCOPE_STORE);
     }
 
     public function maxItemsDisplayCount()
     {
-        return (int)$this->scopeConfig->getValue('checkout/sidebar/max_items_display_count');
+        return (int)$this->scopeConfig->getValue(
+            'checkout/sidebar/max_items_display_count',
+            ScopeInterface::SCOPE_STORE
+        );
     }
 }
